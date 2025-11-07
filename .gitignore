@@ -1,0 +1,24 @@
+# Node / Vite
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# Environment and local settings
+.env
+.env.local
+.env.*.local
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Dependency locks (optional—keep if you want deterministic builds)
+package-lock.json
+# yarn.lock
+*.js
+package.json
+
+*.json
+
