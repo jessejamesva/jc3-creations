@@ -18,7 +18,5 @@ dist/
 package-lock.json
 # yarn.lock
 *.js
-package.json
 
-*.json
 
